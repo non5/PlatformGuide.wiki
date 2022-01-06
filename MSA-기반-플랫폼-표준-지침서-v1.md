@@ -1,1 +1,1 @@
-Welcome to the Helloworld wiki!
+본 문서는 플랫폼 구축 시 따라야 하는 지침들을 안내하는 문서이다.
